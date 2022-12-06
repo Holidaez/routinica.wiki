@@ -5,16 +5,15 @@ Routinica, a Habatica Clone, is a site that "gamifies" self-improvement and task
 * Users can sign up, log in, and log out.
 * Users can use a demo log-in to try the site.
 * Users can only sign up and or log in if they are not currently logged in. 
-* Logged in users are directed to their profile page which displays their character, habits, dailies, todos, and rewards.
+* Logged in users are directed to their profile page which displays their character, habits, dailies, todos, and (BONUS: rewards).
 * Logged out users are directed to the login/ signup page.
 
 ## 2. User Profile
 
 * Logged in users can create, view, edit, and delete their profile details.
   * Profile character
-  * Username
-  * Email
-* Logged in users can view their current health, experience, and level.
+  * About Me
+* Logged in users can view their current health, experience, gold, and level.
 * (BONUS) Logged in users can apply their awards to their character.
 
 
