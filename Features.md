@@ -13,9 +13,9 @@ Routinica, a Habatica Clone, is a site that "gamifies" self-improvement and task
 ## 2. User Profile
 
 * Logged in users can create, view, edit, and delete their profile details.
-* * Profile character
-* * Username
-* * Email
+  * Profile character
+  * Username
+  * Email
 * Logged in users can view their current health, experience, and level.
 * Logged in users can apply their awards to their character.
 
