@@ -1,8 +1,8 @@
 ## Profile
 
 ### Create a Profile
-As a signed up User, I want to create my profile. 
-When I’m in the “Create my Profile” modal:
+* As a signed up User, I want to create my profile. 
+** When I’m in the “Create my Profile” modal:
 I can create an avatar 
 so that I have a character to motivates me to build healthy routines 
 When I submit my Profile, it redirects to my User’s profile name
