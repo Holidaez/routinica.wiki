@@ -15,7 +15,7 @@ Routinica, a Habatica Clone, is a site that "gamifies" self-improvement and task
   * Username
   * Email
 * Logged in users can view their current health, experience, and level.
-* Logged in users can apply their awards to their character.
+* (Bonus) Logged in users can apply their awards to their character.
 
 
 ## 3. Habits
