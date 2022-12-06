@@ -14,6 +14,7 @@ Routinica, a Habatica Clone, is a site that "gamifies" self-improvement and task
   * Profile character
   * About Me
 * Logged in users can view their current health, experience, gold, and level.
+* Logged in user's health, experience, gold, and level will reflect their interactions with their lists in real-time.
 * (BONUS) Logged in users can apply their awards to their character.
 
 
