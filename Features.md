@@ -1,5 +1,3 @@
-# MVP List
-
 Routinica, a Habatica Clone, is a site that "gamifies" self-improvement and task management.
 
 ## 1. New account creation, login, log-out, and guest/demo login
