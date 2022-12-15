@@ -1,15 +1,12 @@
+# Routinica
+
 We are so glad you found our project! Routinca is a Habatica clone built by developers, Brian, Keagan, Erin, and Dave during their time at App Acadamy. The goal of the project was to build a clone after 1 week of learning Python. The developers loved the idea of a "game-ified" version of a self-improvement app. Working with new technologies was both challenging and rewarding and we love how our customizable avatar turned out (Go give it a try at https://routinica.onrender.com/). 
 
-Brian, Keegan, Erin and Dave all finish their current responsibilities in January 2023 and are looking forward to working finding and working with great companies in the future. Be sure to contact them to find out their availability to work for you. 
+Brian, Keegan, Erin and Dave all finish their current responsibilities in January 2023 and are looking forward to working finding and working with great companies in the future. Be sure to contact them to find out their availability to work for you. [About Us](https://github.com/Holidaez/routinica/wiki/About-the-Devs)<p>
 
-## Wiki Link
-
-[About Us](https://github.com/Holidaez/routinica/wiki/About-the-Devs)<p>
-[Database Schema](https://github.com/Holidaez/routinica/wiki/DB-Schema)<p>
-[Features](https://github.com/Holidaez/routinica/wiki/Features)<p>
-[Redux Store](https://github.com/Holidaez/routinica/wiki/Redux-State)<p>
-[Frontend Routes](https://github.com/Holidaez/routinica/wiki/User-Facing-Routes)<p>
-[Backend Routes](https://github.com/Holidaez/routinica/wiki/Backend-Routes)<p>
+## Landing Page
+You can test features without creating a profile by clicking 'Login' and 'Demo User'
+<img width="1502" alt="Screenshot 2022-12-15 at 12 23 11 PM" src="https://user-images.githubusercontent.com/98499225/207926815-c238cdcb-525f-4755-8820-daf84f4cd8c4.png">
 
 ## Tech Stack <p>
 ### Frameworks, Platforms, and Libraries
