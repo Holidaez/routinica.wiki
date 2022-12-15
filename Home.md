@@ -1,4 +1,3 @@
-# Routinica
 
 We are so glad you found our project! Routinca is a Habatica clone built by developers, Brian, Keagan, Erin, and Dave during their time at App Acadamy. The goal of the project was to build a clone after 1 week of learning Python. The developers loved the idea of a "game-ified" version of a self-improvement app. Working with new technologies was both challenging and rewarding and we love how our customizable avatar turned out (Go give it a try at https://routinica.onrender.com/). 
 
