@@ -1,3 +1,9 @@
+## `/`
+
+### Landing/SignUp Page
+
+This page motivates you to signup and work towards a more refined version of yourself! Also has a link to login page.
+
 ## `/login`
 
 ### Log in page
@@ -7,42 +13,24 @@ This page displays a log in form
 * `GET /login`
 * `POST /login`
 
-## `/static/home`
 
-This page is the landing page and displays a signup form and a link to login.
+## `/main`
 
-### Sign up page
-
-* `GET /signup`
-* `POST /signup`
-
-## `/`
+### User App Page
 
 This page displays the logged-in user's avatar and information as well as separate lists of habits, repeating tasks(dailies), to-do's, and rewards. Each of the lists allows for the creation of a new element at the top of the list. They also, when clicked, open a modal for further interaction. 
 
-*Backend Routes
 
-## Modals
+## `/edit/avatar`
 
-## All modals will allow logged-in users to perform update and delete operations for their respective feature.
+### Edit Avatar Page
 
-### Profile
+This page displays the current avatar on the top of screen and selectable Categories and Sub-Categories in the middle to render all thumbnail options. 
 
-* (Backend Routes Here)
+* `PUT /edit/avatar`
 
-### Habits
+## `/(**garbage**)`
 
-* (Backend Routes Here)
+### 404 Page
 
-### Dalies
-
-* (Backend Routes Here)
-
-### To-dos
-
-* (Backend Routes Here)
-
-### Rewards
-
-* (Backend Routes Here)
-
+This Page displays a festive 404 error message should you end up here.
